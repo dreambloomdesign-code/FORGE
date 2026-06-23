@@ -1,0 +1,23 @@
+{
+  "name": "FORGE",
+  "version": "0.1.0",
+  "codexHomeTargets": [
+    "plugins/cache/personal/cowart/0.1.2",
+    "skills/cowart-fast-annotated-imagegen"
+  ],
+  "features": [
+    "cowart-ai-image-panel",
+    "draggable-prompt-panel",
+    "manual-codex-confirmation",
+    "generation-request-claiming",
+    "2k-4k-post-processing",
+    "a-series-and-aspect-ratio-presets",
+    "jpg-png-export",
+    "annotation-dialog-with-reference-upload",
+    "local-replacement-boxes",
+    "brush-thickness-control",
+    "image-preview",
+    "image-grouping",
+    "cowart-mcp-insertion"
+  ]
+}

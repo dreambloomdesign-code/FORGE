@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cowart_mcp": {
+      "command": "C:/Program Files/Git/bin/bash.exe",
+      "args": [
+        "./scripts/start-mcp.sh"
+      ],
+      "cwd": "."
+    }
+  }
+}

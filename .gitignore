@@ -1,0 +1,10 @@
+node_modules/
+dist/
+canvas/
+generated/
+output/
+*.log
+*.err
+__pycache__/
+*.pyc
+.DS_Store

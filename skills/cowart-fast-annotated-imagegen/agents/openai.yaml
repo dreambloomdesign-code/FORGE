@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cowart Fast Annotated ImageGen"
+  short_description: "Generate Cowart revisions from current annotations quickly."
+  default_prompt: "Use $cowart-fast-annotated-imagegen to generate from the current Cowart annotations and place the result beside the source."
